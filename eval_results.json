@@ -1,0 +1,105 @@
+{
+  "config": {
+    "model": "llama3.2",
+    "judge": "llama3.2",
+    "top_k": 3
+  },
+  "averages": {
+    "precision": 0.8,
+    "recall": 0.6059523809523809,
+    "faithfulness": 0.534,
+    "relevancy": 0.6
+  },
+  "results": [
+    {
+      "id": 1,
+      "question": "What is LLM?",
+      "expected_answer": "According to the LLM Training Handout, a large language model (LLM) is a neural network trained on very large amounts of text.",
+      "expected_source": "LLM_Training_Handout.pdf",
+      "answer": "[1], (LLM_Training_Handout.pdf, page 3)\n\nAccording to the LLM Training Handout, a large language model (LLM) is a neural network trained on very large amounts of text.",
+      "retrieved_sources": [
+        "LLM_Training_Handout.pdf p3",
+        "LLM_Training_Handout.pdf p2",
+        "LLM_Training_Handout.pdf p4"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "faith_reason": "directly supported by the CONTEXT",
+      "rel_reason": "Directly answers the question with a clear definition of LLM"
+    },
+    {
+      "id": 2,
+      "question": "How many types of LLMs are there?",
+      "expected_answer": "According to the LLM Training Handout, there are several types of LLMs, including:\n\n1. Base (completion) models\n2. Instruction-tuned (chat) models. These two types of models differ in their training objectives and behavior.",
+      "expected_source": "LLM_Training_Handout.pdf",
+      "answer": "Based on the provided context, I don't know based on the provided documents.",
+      "retrieved_sources": [
+        "LLM_Training_Handout.pdf p2",
+        "LLM_Training_Handout.pdf p5",
+        "LLM_Training_Handout.pdf p3"
+      ],
+      "precision": 1.0,
+      "recall": 0.625,
+      "faithfulness": 0.0,
+      "relevancy": 0.0,
+      "faith_reason": "no supporting context for answer",
+      "rel_reason": "off-topic or I don't know"
+    },
+    {
+      "id": 3,
+      "question": "What is Token?",
+      "expected_answer": "Token is a unit of text that represents a single element, such as a word, character, or subword.",
+      "expected_source": "LLM_Training_Handout.pdf",
+      "answer": "According to [1], page 7, a \"Token\" is a unit of text that represents a single element, such as a word, character, or subword.",
+      "retrieved_sources": [
+        "LLM_Training_Handout.pdf p7",
+        "LLM_Training_Handout.pdf p17",
+        "LLM_Training_Handout.pdf p17"
+      ],
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "faithfulness": 0.0,
+      "relevancy": 1.0,
+      "faith_reason": "No direct support from the CONTEXT, as the definition of a token is not explicitly stated, but rather inferred from the explanation of tokenization.",
+      "rel_reason": "fully answers"
+    },
+    {
+      "id": 4,
+      "question": "What is embeddings?",
+      "expected_answer": "An embeddings refer to the process of converting token IDs into vectors, where each vector represents the meaning and relationships of a token in a specific context. These vectors are shaped to group tokens used in similar contexts together, allowing for the encoding of meaning and relationships in a high-dimensional space. In essence, embeddings are a way to represent words or tokens as numerical vectors that capture their semantic meaning and relationships, enabling the model to understand and generate text that is coherent and contextually relevant.",
+      "expected_source": "LLM_Training_Handout.pdf",
+      "answer": "According to the provided context, [1] and [2], embeddings refer to the process of converting token IDs into vectors, where each vector represents the meaning and relationships of a token in a specific context. These vectors are shaped to group tokens that are used in similar contexts together, allowing for the encoding of meaning and relationships in a high-dimensional space.",
+      "retrieved_sources": [
+        "LLM_Training_Handout.pdf p7",
+        "LLM_Training_Handout.pdf p7",
+        "LLM_Training_Handout.pdf p13"
+      ],
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "faithfulness": 0.67,
+      "relevancy": 1.0,
+      "faith_reason": "The answer is supported by the context, but could be more specific and detailed.",
+      "rel_reason": "Directly defines the concept of embeddings"
+    },
+    {
+      "id": 5,
+      "question": "How LLMs are created and trained?",
+      "expected_answer": "The stages of creating and training an LLM are:\n\n1. Data collection, cleaning, and filtering\n2. Pre-training foundation (base) model\n3. Supervised fine-tuning\n4. Alignment using RLHF/DPO",
+      "expected_source": "LLM_Training_Handout.pdf",
+      "answer": "According to [3], (LLM_Training_Handout.pdf, page 9), the stages of creating and training an LLM are:\n\n1. Data collection, cleaning, and filtering\n2. Pre-training foundation (base) model\n3. Supervised fine-tuning\n4. Alignment using RLHF/DPO\n\nThese stages are described in detail in the provided document.",
+      "retrieved_sources": [
+        "LLM_Training_Handout.pdf p3",
+        "LLM_Training_Handout.pdf p2",
+        "LLM_Training_Handout.pdf p9"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "faithfulness": 1.0,
+      "relevancy": 0.0,
+      "faith_reason": "All answers are supported by the CONTEXT",
+      "rel_reason": "Off-topic, does not directly answer the question"
+    }
+  ]
+}
